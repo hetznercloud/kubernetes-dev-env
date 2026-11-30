@@ -146,6 +146,7 @@ resource "terraform_data" "k3sup_control" {
           --disable=local-storage \
           --disable=servicelb \
           --disable=traefik \
+          --disable=gateway-api-crd \
           --flannel-backend=none \
           %{~if var.use_cloud_routes~}
           --node-external-ip='${hcloud_server.control.ipv4_address}' \
