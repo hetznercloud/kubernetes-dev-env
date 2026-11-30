@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.11.1](https://github.com/hetznercloud/kubernetes-dev-env/releases/tag/v0.11.1)
+
+[Compare to previous version](https://github.com/hetznercloud/kubernetes-dev-env/compare/v0.11.0...v0.11.1)
+
+### Bug Fixes
+
+- disable k3s bundled gateway-api-crd helm chart (#305) ([cdd0e32](https://github.com/hetznercloud/kubernetes-dev-env/commit/cdd0e32ec80e7199061f842788e081ba3dd0e007))
+
 ## [v0.11.0](https://github.com/hetznercloud/kubernetes-dev-env/releases/tag/v0.11.0)
 
 ### Features
