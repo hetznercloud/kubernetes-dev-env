@@ -88,7 +88,7 @@ resource "helm_release" "hcloud_csi_driver" {
   chart      = "hcloud-csi"
   repository = "https://charts.hetzner.cloud"
   namespace  = "kube-system"
-  version    = "2.24.3"
+  version    = "2.25.0"
   wait       = true
 }
 
